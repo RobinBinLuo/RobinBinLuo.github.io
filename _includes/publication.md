@@ -38,16 +38,19 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/quantum switch 6.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/quantum-switch-wiopt.png" class="teaser img-fluid z-depth-1">
     <abbr class="badge">WiOpt'26</abbr>
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title">On the Analysis of a Quantum MDP Algorithm for Optimizing the Entanglement Throughput of Quantum Switches</div>
     <div class="author"><strong>Bin Luo</strong>, John C.S. Lui</div>
-    <div class="periodical"><em>To appear in 24rd International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) </em></div>
-    <!-- <div class="links">
-    <a href="assets/files/Quantum_Algorithm_for_Finite_Horizon_MDP_icml2025-2.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-  </div> -->
+    <div class="periodical"><em>24rd International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) </em></div>
+    <div class="links">
+    <a href="assets/files/2_WiOpt__On_the_Analysis_of_a_Quantum_MDP_Algorithm_for_Optimizing_the_Entanglement_Throughput_of_Quantum_Switches.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+  </div>
+      <div class="links">
+    <a href="https://youtu.be/ahQ-Q9vpq4s" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Video</a>
+  </div>
   </div>
 </div>
 </li>

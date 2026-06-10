@@ -3,7 +3,7 @@ layout: homepage
 ---
 
 ## About Me
-I am currently a Ph.D. candidate in the Department of <a href="https://www.cse.cuhk.edu.hk"  target="_blank">Computer Science and Engineering (CSE)</a> at <a href="https://www.cuhk.edu.hk/chinese/index.html"  target="_blank">The Chinese University of Hong Kong (CUHK)</a> under the supervision of <a href="http://www.cse.cuhk.edu.hk/~cslui/"  target="_blank">Choh-Ming Li Chair Professor John C.S. Lui (ACM Fellow, IEEE Fellow)</a> in Hong Kong. I am also a member of <a href="http://ansrlab.cse.cuhk.edu.hk"  target="_blank">Advanced Networking and System Research Laboratory (ANSR Lab)</a> led by <a href="http://www.cse.cuhk.edu.hk/~cslui/"  target="_blank"> Professor John C.S. Lui</a>. My research focuses on developing quantum algorithms that are more efficient than classical algorithms and employing these quantum algorithms in a (distributed) quantum network. 
+I am currently a Ph.D. candidate in the Department of <a href="https://www.cse.cuhk.edu.hk"  target="_blank">Computer Science and Engineering (CSE)</a> at <a href="https://www.cuhk.edu.hk/chinese/index.html"  target="_blank">The Chinese University of Hong Kong (CUHK)</a> under the supervision of <a href="http://www.cse.cuhk.edu.hk/~cslui/"  target="_blank">Choh-Ming Li Chair Professor John C.S. Lui (ACM Fellow, IEEE Fellow)</a> in Hong Kong. I am also a member of <a href="http://ansrlab.cse.cuhk.edu.hk"  target="_blank">Advanced Networking and System Research Laboratory (ANSR Lab)</a> led by <a href="http://www.cse.cuhk.edu.hk/~cslui/"  target="_blank"> Professor John C.S. Lui</a>. My current research focuses on the theory of quantum algorithms and quantum query complexity, with applications to stochastic optimization, reinforcement learning, and quantum networks.
 
 Prior to joining the Ph.D. program, I received my bachelor's degree in June 2023 from the School of Mathematics at <a href="https://www.sysu.edu.cn" target = "_blank"> Sun Yat-sen University (SYSU)</a>, majoring in Mathematics and Applied Mathematics. 
 
@@ -21,10 +21,9 @@ Prior to joining the Ph.D. program, I received my bachelor's degree in June 2023
 - **[Dec. 2025]** <a href="https://www.cast.org.cn/xw/tzgg/ZZRC/art/2025/art_5891dcb9fbd64d8ba7e68427ebbba789.html" target="_blank">China Association for Science and Technology Young Science & Technology Talent Training Program – Doctoral Fellowship </a> sponsored by the China Science and Technology Development Foundation
 - **[March. 2025]** <a href="https://infocom2025.ieee-infocom.org/authors/student-travel-grant" target="_blank">Type-A Student Travel Grant of IEEE INFOCOM</a> sponsored by IEEE Communication Society (ComSoc)
 - **[June. 2023]** Sun Yat-sen University Outstanding Undergraduate Thesis Award (Top 10%)
-
-<!-- - **[Feb. 2021]** Meritorious Winner, Mathematical Contest in Modeling (Top 7% in the world)
+- **[Feb. 2021]** Meritorious Winner, Mathematical Contest in Modeling (Top 7% in the world)
 - **[June. 2021]** SYSU Outstanding Student First Class Scholarship (Top 5%)
-- **[June. 2020, 2022]** SYSU Outstanding Student Second Class Scholarship (Top 10%) -->
+- **[June. 2020, 2022]** SYSU Outstanding Student Second Class Scholarship (Top 10%)
 
 <!-- ## Internship
 - **[Feb. 2026 - Oct. 2026]** Research Internship in Tencent Quantum Lab, mentored by <a href="https://www.cse.cuhk.edu.hk/~syzhang/" target="_blank">Dr. Shengyu Zhang</a> and <a href="https://scholar.google.com/citations?user=SB24D6gAAAAJ&hl=en" target="_blank">Dr. Jonathan Allcock</a>. -->
@@ -33,7 +32,7 @@ Prior to joining the Ph.D. program, I received my bachelor's degree in June 2023
 ### Peer Review Contributions
 <!-- *Peer review contributions to conferences and journals.* -->
 - **Conference Reviewer**
-  - International Conference on Machine Learning (ICML), 2026
+  - International Conference on Machine Learning (ICML), 2026 (Gold Reviewer)
   - International Conference on Quantum Communications, Networking, and Computing (QCNC), 2026
   - IEEE International Conference on Communications (ICC), 2026
 - **Journal Reviewer**
