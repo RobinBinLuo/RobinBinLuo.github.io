@@ -198,7 +198,7 @@
     <abbr class="badge">arXiv</abbr>
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title">A Scalable Distributed Quantum Optimization Framework via Factor Graph Paradigm</div>
+    <div class="title"><a href="https://arxiv.org/abs/2603.07673" target="_blank">A Scalable Distributed Quantum Optimization Framework via Factor Graph Paradigm</a></div>
     <div class="author">Yuwen Huang, Xiaojun Lin, <strong>Bin Luo</strong>, John C.S. Lui</div>
     <!-- <div class="periodical"><em>To appear in 24rd International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) </em></div> -->
     <div class="links">
