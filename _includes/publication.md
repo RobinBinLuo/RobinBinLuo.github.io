@@ -31,23 +31,7 @@
 </div>
 </li> -->
 
-<li>
-<div class="pub-row">
 
-  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/heavy-tailed SGD noise.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">arXiv</abbr>
-  </div>
-  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title"><a href="https://arxiv.org/abs/2607.25492" target="_blank">Quantum Speedups for Stochastic Optimization with Heavy-Tailed Noise</a></div>
-    <div class="author"><strong>Bin Luo</strong>, Chengchang Liu, Jonathan Allcock, Shengyu Zhang, John C.S. Lui</div>
-    <!-- <div class="periodical"><em>24rd International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) </em></div> -->
-    <div class="links">
-    <a href="https://arxiv.org/abs/2607.25492" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">arXiv</a>
-  </div>
-  </div>
-</div>
-</li>
 
 
 <li>
@@ -149,7 +133,7 @@
     <!-- <div class="periodical"><em>To appear in 24rd International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) </em></div> -->
     <div class="links">
     <a href="https://arxiv.org/abs/2603.07673" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">arXiv</a>
-    </div> 
+    </div>
     </div>
 </div>
 </li>
@@ -180,6 +164,52 @@
 </div>
 
 
+
+ <h3 id="publications" style="margin: 2px 0px -15px;">Preprint</h3>
+
+<div class="publications">
+<ol class="bibliography">
+
+
+<li>
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/heavy-tailed SGD noise.png" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">arXiv</abbr>
+  </div>
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="https://arxiv.org/abs/2607.25492" target="_blank">Quantum Speedups for Stochastic Optimization with Heavy-Tailed Noise</a></div>
+    <div class="author"><strong>Bin Luo</strong>, Chengchang Liu, Jonathan Allcock, Shengyu Zhang, John C.S. Lui</div>
+    <!-- <div class="periodical"><em>24rd International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) </em></div> -->
+    <div class="links">
+    <a href="https://arxiv.org/abs/2607.25492" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">arXiv</a>
+  </div>
+  </div>
+</div>
+</li>
+
+
+<li>
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/fig_EPR_vs_diameter.png" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">arXiv</abbr>
+  </div>
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title">A Scalable Distributed Quantum Optimization Framework via Factor Graph Paradigm</div>
+    <div class="author">Yuwen Huang, Xiaojun Lin, <strong>Bin Luo</strong>, John C.S. Lui</div>
+    <!-- <div class="periodical"><em>To appear in 24rd International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) </em></div> -->
+    <div class="links">
+    <a href="https://arxiv.org/abs/2603.07673" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">arXiv</a>
+    </div>
+    </div>
+</div>
+</li>
+
+</ol>
+</div>
 
 
 <h3 id="publications" style="margin: 2px 0px -15px;">Patents</h3>
