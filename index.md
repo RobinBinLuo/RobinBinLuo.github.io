@@ -16,6 +16,8 @@ Prior to joining the Ph.D. program, I received my bachelor's degree in June 2023
 {% include_relative _includes/publication.md %}
 {% include_relative _includes/talks.md %}
 
+## Internship
+- **[Feb. 2026 - Oct. 2026]** Research Internship in Tencent Quantum Lab, mentored by <a href="https://www.cse.cuhk.edu.hk/~syzhang/" target="_blank">Dr. Shengyu Zhang</a> and <a href="https://scholar.google.com/citations?user=SB24D6gAAAAJ&hl=en" target="_blank">Dr. Jonathan Allcock</a>.
 
 ## Selected Awards/Grants
 - **[Dec. 2025]** <a href="https://www.cast.org.cn/xw/tzgg/ZZRC/art/2025/art_5891dcb9fbd64d8ba7e68427ebbba789.html" target="_blank">China Association for Science and Technology Young Science & Technology Talent Training Program – Doctoral Fellowship </a> sponsored by the China Science and Technology Development Foundation
@@ -25,8 +27,6 @@ Prior to joining the Ph.D. program, I received my bachelor's degree in June 2023
 - **[June. 2021]** SYSU Outstanding Student First Class Scholarship (Top 5%)
 - **[June. 2020, 2022]** SYSU Outstanding Student Second Class Scholarship (Top 10%)
 
-<!-- ## Internship
-- **[Feb. 2026 - Oct. 2026]** Research Internship in Tencent Quantum Lab, mentored by <a href="https://www.cse.cuhk.edu.hk/~syzhang/" target="_blank">Dr. Shengyu Zhang</a> and <a href="https://scholar.google.com/citations?user=SB24D6gAAAAJ&hl=en" target="_blank">Dr. Jonathan Allcock</a>. -->
 
 ## Professional Services
 ### Peer Review Contributions
