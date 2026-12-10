@@ -36,6 +36,26 @@
 <li>
 <div class="pub-row">
 
+  <!-- <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/heavy-tailed SGD noise.png" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">SIGMETRICS'27</abbr>
+  </div> -->
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title">Online Adaptive Classical and Quantum Learning with Application to Quantum Computing</div>
+    <div class="author">Yu Jiang, Xuchuang Wang, Maoli Liu, <strong>Bin Luo</strong>, Yuwen Huang, Zhuohua Li, John C.S. Lui, Don Towsley</div>
+    <div class="periodical"><em> ACM International Conference on Measurement and Modeling of Computer Systems (SIGMETRICS), 2027. </em></div>
+    <!-- <div class="links">
+    <a href="https://arxiv.org/abs/2607.25492" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">arXiv</a>
+  </div> -->
+  </div>
+</div>
+</li>
+
+
+
+<li>
+<div class="pub-row">
+
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/img/heavy-tailed SGD noise.png" class="teaser img-fluid z-depth-1">
     <abbr class="badge">NeurIPS'26</abbr>
