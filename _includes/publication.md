@@ -57,7 +57,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/heavy-tailed SGD noise.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/neurips-2026-heavy-tailed-optimization.png" class="teaser img-fluid z-depth-1" alt="Quantum mean estimation uses heavy-tailed stochastic gradients to guide optimization steps">
     <abbr class="badge">NeurIPS'26</abbr>
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
@@ -97,7 +97,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/quantum algorithm for finite-horizon MDPs.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/icml-2025-quantum-value-iteration.png" class="teaser img-fluid z-depth-1" alt="Quantum value iteration works backward through the stages of a finite-horizon Markov decision process">
     <abbr class="badge">ICML'25</abbr>
   </div>
 
