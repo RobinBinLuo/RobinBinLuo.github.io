@@ -36,10 +36,10 @@
 <li>
 <div class="pub-row">
 
-  <!-- <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/heavy-tailed SGD noise.png" class="teaser img-fluid z-depth-1">
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/sigmetrics-2027-hybrid-learning.png" class="teaser img-fluid z-depth-1" alt="Adaptive selection of classical and quantum queries to identify the best candidate">
     <abbr class="badge">SIGMETRICS'27</abbr>
-  </div> -->
+  </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title">Online Adaptive Classical and Quantum Learning with Application to Quantum Computing</div>
     <div class="author">Yu Jiang, Xuchuang Wang, Maoli Liu, <strong>Bin Luo</strong>, Yuwen Huang, Zhuohua Li, John C.S. Lui, Don Towsley</div>
